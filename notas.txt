@@ -1,1 +1,6 @@
+
+
+linha 1
+#Linha 2 corrigida manualmente
 linha 2 - Branch Funcionalidade1
+Linha 3 - Funcionalidade2 # Corrigida após conflito de merge
